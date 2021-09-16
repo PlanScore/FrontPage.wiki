@@ -59,6 +59,7 @@ The new state library page is now part of your build - try it out!
 
 # The Announcement
 ![A blue announcement says "Announcement text!" and has a link "Call to action!" fixed above the PlanScore site.](https://user-images.githubusercontent.com/1162736/133694048-a3776ab9-715e-44d1-aac0-476f3c140e73.png)
+
 The announcement appears at the top of every page until a user dismisses it.
 
 Once they do, it will stay closed for up to a week, which is stored in a cookie.
