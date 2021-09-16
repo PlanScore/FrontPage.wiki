@@ -34,9 +34,9 @@ A state page should contain a blurb of information about the state, a map, and t
 1. There is a folder called `library/_statetemplate` which you can duplicate and rename to the state name, lowercase.
 2. Open the `index.src.html` file within that new state folder and Find and Replace `STATE_NAME` with the actual state name, Capitalized. There is a button near the end where it is within an `href=` property, which should be in lowercase.
 3. Replace the `<!-- INTRO` comment with an actual introduction or summary of the state.
-4. Insert a map embed, by pasting over `<!-- INSERT MAP EMBED CODE HERE, WITH class="map" -->` then add `class="map"` to the embed. The demo pages use google maps, and the class is added right to the `iframe` (see Oregon, C
+4. Insert a map embed, by pasting over `<!-- INSERT MAP EMBED CODE HERE, WITH class="map" -->` then add `class="map"` to the embed. The demo pages use google maps, and the class is added right to the `iframe` (see Oregon, Colorado for examples).
 5. If you need more than one plan, copy the card html, starting with `<li class="card">` ending and including `</li>` and paste it into the section it pertains to `US House` `State Senate` or `State House` (each is labelled with a comment). It should go between a `<ul>` and the `</ul>` but outside of all other `<li></li>` tags.
-6. The things to change, per card, are listed below:
+6. Customize each card, by finding and replacing the unique values:
 
      `PLAN_URL`: url of plan on live site, typically /plan.html?TIMESTAMP (ex: `/plan.html?20210629T164045.985413296Z` which would lead to [https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z](https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z)
 
