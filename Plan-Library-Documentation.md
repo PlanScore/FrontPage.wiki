@@ -34,8 +34,8 @@ A state page should contain a blurb of information about the state, a map, and t
 1. There is a folder called `library/_statetemplate` which you can duplicate and rename to the state name, lowercase.
 2. Open the `index.src.html` file within that new state folder and Find and Replace `STATE_NAME` with the actual state name, Capitalized. There is a button near the end where it is within an `href=` property, which should be in lowercase.
 3. Replace the `<!-- INTRO` comment with an actual introduction or summary of the state.
-4. Insert a map embed, by pasting over `<!-- INSERT MAP EMBED CODE HERE, WITH class="map" -->` then add `class="map"` to the embed, and edit the size to `width="344" height="197"`. The demo pages use google maps, and the class is added right to the `iframe`, like so:
-`<iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2932796.228578474!2d-122.8309901047423!3d44.123408957847374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54936e7c9b9f6a55%3A0x7d4c65db7a0bb876!2sOregon!5e0!3m2!1sen!2sus!4v1631832137258!5m2!1sen!2sus" width="344" height="197" style="border:0;" allowfullscreen="" loading="lazy"></iframe>`
+4. Insert a map embed, by pasting over `<!-- INSERT MAP EMBED CODE HERE, WITH class="map" -->` then add `class="map"` to the embed, and modify the size to `width="344" height="197"`. The demo pages use google maps, and the class is added right to the `iframe`, like so:
+`<iframe class="map" src=... width="344" height="197" ...`
 5. If you need more than one plan, copy the card html, starting with `<li class="card">` ending and including `</li>` and paste it into the section it pertains to `US House` `State Senate` or `State House` (each is labelled with a comment). It should go between a `<ul>` and the `</ul>` but outside of all other `<li></li>` tags.
 6. Customize each card, by finding and replacing the unique values:
 
