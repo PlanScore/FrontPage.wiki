@@ -47,3 +47,6 @@ Okay so now your page is looking good, but it won't be built.
 
 7. Open `webpack.config.js`
 8. Scroll on down to `LIBRARY_JS6_FILES` and add the `./library/STATE_NAME/index.js6,` to the array.
+9. Run `npm run build` or restart your `npm run serve`
+
+
