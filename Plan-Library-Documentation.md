@@ -55,4 +55,18 @@ Okay so now your page is looking good, but it won't be built.
 8. Scroll on down to `LIBRARY_JS6_FILES` and add the `./library/STATE_NAME/index.js6,` to the array.
 9. Run `npm run build` or restart your `npm run serve`
 
+The new state library page is now part of your build - try it out!
+
+# The announcement
+![A blue announcement says "Announcement text!" and has a link "Call to action!" fixed above the PlanScore site.](https://user-images.githubusercontent.com/1162736/133694048-a3776ab9-715e-44d1-aac0-476f3c140e73.png)
+The announcement appears at the top of every page until a user dismisses it.
+
+Once they do, it will stay closed for up to a week, which is stored in a cookie.
+
+To update it, you need to edit the `global.js` JavaScript file, which contains JavaScript that every page needs.
+
+Line 30 is the message itself `Announcement text!` in the example above.
+Line 31 has the html for the call to action. Update the `href=` to point it to any URL you'd like.
+Line 32 has the call to action text itself "Call to action!" in the example above.
+
 
