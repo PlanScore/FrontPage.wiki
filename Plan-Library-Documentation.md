@@ -33,27 +33,29 @@ A state page should contain a blurb of information about the state, a map, and t
 
 1. There is a folder called `library/_statetemplate` which you can duplicate and rename to the state name, lowercase.
 2. Open the `index.src.html` file within that new state folder and Find and Replace `STATE_NAME` with the actual state name, Capitalized. There is a button near the end where it is within an `href=` property, which should be in lowercase.
-3. For each plan, copy the card html, starting with `<li class="card">` ending and including `</li>`.
-4. Paste it into the section it pertains to `US House` `State Senate` or `State House`.
-5. The things to change are, you can use cmd+F to find them:
+3. Replace the `<!-- INTRO` comment with an actual introduction or summary of the state.
+4. Insert a map embed, by pasting over `<!-- INSERT MAP EMBED CODE HERE, WITH class="map" -->` then add `class="map"` to the embed. The demo pages use google maps, and the class is added right to the `iframe` (see Oregon, C
+5. For each plan, copy the card html, starting with `<li class="card">` ending and including `</li>` and paste it into the section it pertains to `US House` `State Senate` or `State House` (each is labelled with a comment). It should go between a `<ul>` and the `</ul>` but outside of all other `<li></li>` tags.
+6. The things to change are, you can use cmd+F to find them:
 
-    `PLAN_URL`: url of plan on live site, typically /plan.html?TIMESTAMP (ex: `/plan.html?20210629T164045.985413296Z` which would lead to [https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z](https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z)
+     `PLAN_URL`: url of plan on live site, typically /plan.html?TIMESTAMP (ex: `/plan.html?20210629T164045.985413296Z` which would lead to [https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z](https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z)
 
-    `AUTHOR`: organization or person who authored this plan
+     `AUTHOR`: organization or person who authored this plan
 
-    `DATETIME`: The date the plan was uploaded, be sure to update both the property (for accessibility) and the text itself (for readability)
+     `DATETIME`: The date the plan was uploaded, be sure to update both the property (for accessibility) and the text itself (for readability)
 
-    `PLAN_NOTES`: Anything you want to say about the plan.
+     `PLAN_NOTES`: Anything you want to say about the plan.
 
-6. For enacted plan, there is a note `ENACT` to add the class "enacted" to the `<h3>` of the `STATE_NAME`. This adds a small red badge:
+7. For enacted plan, there is a comment `ENACT` to add the class "enacted" to the `<h3>` of the `STATE_NAME`. This adds a small red badge:
 
 ![Colorado followed by an Enacted badge, with a red border](https://user-images.githubusercontent.com/1162736/133690996-44601021-67eb-445b-b550-78f01e3548f0.png)
+`<h3 class="state-name enacted">Colorado</h3>`
 
-Okay so now your page is looking good, but it won't be built.
+Okay so now your page is looking good, but it won't be built so you can't see it.
 
-7. Open `webpack.config.js`
-8. Scroll on down to `LIBRARY_JS6_FILES` and add the `./library/STATE_NAME/index.js6,` to the array.
-9. Run `npm run build` or restart your `npm run serve`
+8. Open `webpack.config.js`
+9. Scroll on down to `LIBRARY_JS6_FILES` and add the `./library/STATE_NAME/index.js6,` to the array.
+10. Run `npm run build` or restart your `npm run serve`
 
 The new state library page is now part of your build - try it out!
 
