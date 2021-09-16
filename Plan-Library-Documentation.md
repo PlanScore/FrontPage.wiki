@@ -4,7 +4,7 @@ The Plan Library is a place to propose and analyze not-necessarily enacted redis
 
 Right now the Library is a static set of pages.
 
-## The Index
+## The Library Index
 
 The index is at `/library` and contains the three files:
 `index.js6` for any page-specific JavaScript
@@ -13,7 +13,7 @@ The index is at `/library` and contains the three files:
 
 These three files are compiled on build, to create everything you see at `{siteurl}/library` (ie [dev.planscore.org/library](https://dev.planscore.org/library) in development, and [planscore.campaignlegal.org/library](https://planscore.campaignlegal.org/library) once it goes live)
 
-## no_plans
+## The no_plans page is default
 
 This page is where visitors are led when they choose a state without a unique plan page.
 
@@ -24,7 +24,7 @@ One quick feature that could be added is to add a `?state_name` query string, th
 
 Further down the road, this pattern should be abandoned entirely, in favor of the backend providing a list of which states have pages, and using the correct href within `library/index.js6` `initStatePicker`.
 
-## state library pages
+## State Library pages
 Because there is no logic to generate state pages, they're each unique and managed one by one.
 
 A state page should contain a blurb of information about the state, a map, and then a series of cards.  Each card represents a potential proposed plan for that state.
@@ -57,7 +57,7 @@ Okay so now your page is looking good, but it won't be built.
 
 The new state library page is now part of your build - try it out!
 
-# The announcement
+# The Announcement
 ![A blue announcement says "Announcement text!" and has a link "Call to action!" fixed above the PlanScore site.](https://user-images.githubusercontent.com/1162736/133694048-a3776ab9-715e-44d1-aac0-476f3c140e73.png)
 The announcement appears at the top of every page until a user dismisses it.
 
