@@ -36,11 +36,17 @@ A state page should contain a blurb of information about the state, a map, and t
 3. For each plan, copy the card html, starting with `<li class="card">` ending and including `</li>`.
 4. Paste it into the section it pertains to `US House` `State Senate` or `State House`.
 5. The things to change are, you can use cmd+F to find them:
+
 `PLAN_URL`: url of plan on live site, typically /plan.html?TIMESTAMP (ex: `/plan.html?20210629T164045.985413296Z` which would lead to [https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z](https://planscore.campaignlegal.org/plan.html?20210629T164045.985413296Z)
+
 `AUTHOR`: organization or person who authored this plan
+
 `DATETIME`: The date the plan was uploaded, be sure to update both the property (for accessibility) and the text itself (for readability)
+
 `PLAN_NOTES`: Anything you want to say about the plan.
+
 6. For enacted plan, there is a note `ENACT` to add the class "enacted" to the `<h3>` of the `STATE_NAME`. This adds a small red badge:
+
 ![Colorado followed by an Enacted badge, with a red border](https://user-images.githubusercontent.com/1162736/133690996-44601021-67eb-445b-b550-78f01e3548f0.png)
 
 Okay so now your page is looking good, but it won't be built.
