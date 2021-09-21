@@ -25,24 +25,25 @@ To work properly, you'll be inserting list items into an unordered list:
 ```
 The card itself can be copied here:
 ```
-        <!--CO Jun 29th 2021 Card-->
-        <li class="card">
-          <div class="state">
-            <h3 class="state-name enacted">STATE_NAME</h3>
-          </div>
-          <div class="summary">
-            <a href="PLAN_URL">View this STATE_NAME PLAN_TYPE</a>
-            <div class="byline">Authored by: AUTHOR</div>
-            <p>
-              DESCRIPTION
-            </p>
-          </div>
-          <div class="status">
-              Added to PlanScore:
-              <time datetime="2001-01-31">DATE_TIME</time>  <!--both date values should be the same for accessibility-->
-          </div>
-        </li>
-        <!--END Card-->
+        <!--BEGIN Card-->
+  <li class="card">
+    <div class="state">
+      <h3 class="state-name enacted">STATE_NAME</h3>
+    </div>
+    <div class="summary">
+      <a href="PLAN_URL">View this STATE_NAME PLAN_TYPE</a>
+      <div class="byline">Authored by: AUTHOR</div>
+      <p>
+        DESCRIPTION
+      </p>
+    </div>
+    <div class="status">
+      Added to PlanScore:
+      <time datetime="2001-01-31">DATE_TIME</time>  
+      <!--both date values should be the same date, first in computer format yyyy-mm-dd then human friendly "Jan 31st, 2001"-->
+    </div>
+  </li>
+<!--END Card-->
 ```
 
 The values you need to find+replace are:
