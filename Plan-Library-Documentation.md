@@ -45,6 +45,14 @@ The card itself can be copied here:
         <!--END Card-->
 ```
 
+The values you need to find+replace are:
+`STATE_NAME`
+`PLAN_URL`
+`PLAN_TYPE`
+`AUTHOR`
+`DESCRIPTION`
+`DATE_TIME` (as well as the `datetime=` property)
+
 ## The no_plans page is default
 
 This page is where visitors are led when they choose a state without a unique plan page.
