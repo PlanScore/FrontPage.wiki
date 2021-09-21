@@ -23,31 +23,26 @@ To work properly, you'll be inserting list items into an unordered list:
   </ul>
 </div>
 ```
-
+The card itself can be copied here:
 ```
         <!--CO Jun 29th 2021 Card-->
         <li class="card">
           <div class="state">
-            <h3 class="state-name enacted">Colorado</h3>
+            <h3 class="state-name enacted">STATE_NAME</h3>
           </div>
           <div class="summary">
-            <a href="/plan.html?20210902T231913.258530486Z">View this CO US House Plan</a>
-            <div class="byline">Authored by: Colorado Independent Redistricting Commission.</div>
+            <a href="PLAN_URL">View this STATE_NAME PLAN_TYPE</a>
+            <div class="byline">Authored by: AUTHOR</div>
             <p>
-              The 83rd Legislature, 1st Called Session, enacted S.B. 3 (PLAN H358),
-              the plan used to elect members to the Texas House from 2014-2018.
-              The U.S. District Court for the Western District of Texas ordered
-              changes to districts 90, 97 and 99 in Tarrant County for the 2020
-              elections. The resulting statewide plan (PLAN H414) is effective
-              January 2021.
+              DESCRIPTION
             </p>
           </div>
           <div class="status">
               Added to PlanScore:
-              <time datetime="2021-06-29">Jun 29th, 2021</time>
+              <time datetime="2001-01-31">DATE_TIME</time>  <!--both date values should be the same for accessibility-->
           </div>
         </li>
-        <!--END CO June 29th 2021 Card-->
+        <!--END Card-->
 ```
 
 ## The no_plans page is default
