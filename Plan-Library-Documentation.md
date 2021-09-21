@@ -15,6 +15,15 @@ These three files are compiled on build, to create everything you see at `{siteu
 
 ###Recent Plans
 This section shares the `cards.scss` styles with the state library pages.
+To work properly, you'll be inserting list items into an unordered list:
+``` 
+<div class="card-deck">
+  <ul>
+    <!--Cards go here-->
+  </ul>
+</div>
+```
+
 ```
         <!--CO Jun 29th 2021 Card-->
         <li class="card">
