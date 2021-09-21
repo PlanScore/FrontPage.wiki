@@ -10,6 +10,22 @@ Here you'll find all styles, divided into modules. The bulk of the sitewide CSS 
 
 The remainder are styles that only a few pages load and you can see which modules are loaded into which page by looking at the index.scss for a specific page.
 
+#### general.scss
+Sass is used for nesting, with media queries generally inside of the components they affect (opposite of regular CSS where the media queries are the parent).
+
+The selectors start with general, sitewide tags.
+
+Then proceed with custom classes, generally top to bottom of the page (so announcements, nav, content, footer).
+
+Properties are generally in this order:
+1. Positioning
+2. Display & Box Model
+3. Color
+4. Text
+5. Animation/Behavior/Other
+
+If fewer than ~5 properties, they're usually clumped together. With more than 5, they're generally separated by an extra line break between sections. This is the general logic today, but up to future maintainers how that might shift.
+
 ### _statetemplate
 This is documented in the [README](https://github.com/PlanScore/FrontPage#the-state-pages-are-special), you don't want to update state pages directly, they're generated from the _statetemplate folder when you run `npm run states` (or during deployment via circle)
 
