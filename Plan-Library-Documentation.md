@@ -40,7 +40,6 @@ The card itself can be copied here:
   <div class="status">
     Added to PlanScore:
     <time datetime="2001-01-31">DATE_TIME</time>  
-    <!--both date values should be the same date, first in computer format yyyy-mm-dd then human friendly "Jan 31st, 2001"-->
   </div>
 </li>
 <!--END Card-->
