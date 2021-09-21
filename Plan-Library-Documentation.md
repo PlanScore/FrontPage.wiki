@@ -47,11 +47,16 @@ The card itself can be copied here:
 
 The values you need to find+replace are:
 `STATE_NAME`
+
 `PLAN_URL`
+
 `PLAN_TYPE`
+
 `AUTHOR`
+
 `DESCRIPTION`
-`DATE_TIME` (as well as the `datetime=` property)
+
+`DATE_TIME` (Ex: "Jan 31st, 2001" as well as the `datetime=` property `2001-01-31`)
 
 ## The no_plans page is default
 
