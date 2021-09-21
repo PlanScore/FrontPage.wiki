@@ -13,6 +13,34 @@ The index is at `/library` and contains the three files:
 
 These three files are compiled on build, to create everything you see at `{siteurl}/library` (ie [dev.planscore.org/library](https://dev.planscore.org/library) in development, and [planscore.campaignlegal.org/library](https://planscore.campaignlegal.org/library) once it goes live)
 
+###Recent Plans
+This section shares the `cards.scss` styles with the state library pages.
+```
+        <!--CO Jun 29th 2021 Card-->
+        <li class="card">
+          <div class="state">
+            <h3 class="state-name enacted">Colorado</h3>
+          </div>
+          <div class="summary">
+            <a href="/plan.html?20210902T231913.258530486Z">View this CO US House Plan</a>
+            <div class="byline">Authored by: Colorado Independent Redistricting Commission.</div>
+            <p>
+              The 83rd Legislature, 1st Called Session, enacted S.B. 3 (PLAN H358),
+              the plan used to elect members to the Texas House from 2014-2018.
+              The U.S. District Court for the Western District of Texas ordered
+              changes to districts 90, 97 and 99 in Tarrant County for the 2020
+              elections. The resulting statewide plan (PLAN H414) is effective
+              January 2021.
+            </p>
+          </div>
+          <div class="status">
+              Added to PlanScore:
+              <time datetime="2021-06-29">Jun 29th, 2021</time>
+          </div>
+        </li>
+        <!--END CO June 29th 2021 Card-->
+```
+
 ## The no_plans page is default
 
 This page is where visitors are led when they choose a state without a unique plan page.
